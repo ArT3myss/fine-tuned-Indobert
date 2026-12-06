@@ -1,0 +1,42 @@
+# Parameter penelitian. Semua angka di sini mengikuti BAB 3 + keputusan 26 Nov 2026.
+seed: 42
+labels: [negatif, netral, positif]          # urutan id label 0,1,2
+
+youtube:
+  keywords_file: config/keywords.txt
+  published_after: "2026-03-28T00:00:00Z"   # BAB 3: 28 Maret 2026
+  published_before: "2026-10-01T00:00:00Z"  # BAB 3: s.d. 30 September 2026
+  region_code: ID
+  relevance_language: id
+  pages_per_keyword: 3                      # 50 video/halaman, 100 unit kuota/halaman
+  min_comment_count: 5                      # video dengan komentar < ini dibuang (diturunkan dari 20, 26 Nov)
+
+filter:
+  min_words_top_level: 1                    # komentar pendek seperti "setuju" atau "hoax" tetap bermakna (diubah dari 3, 26 Nov)
+  fasttext_model: models/lid.176.ftz        # opsional; jika tidak ada pakai heuristik leksikon
+  fasttext_min_prob: 0.40
+
+annotation:
+  n_label: 3000                             # jumlah komentar yang dianotasi (sheet anotasi)
+  n_sentimen_target: 2250                   # revisi 27 Nov 2026: target komentar bersentimen setelah buang dikeluarkan
+  n_reserve: 600                            # cadangan pengganti label "buang"
+  kappa_fraction: 0.20                      # BAB 3: subset 20% untuk Cohen's kappa
+
+split:                                      # BAB 3: stratified 80:10:10
+  val: 0.10
+  test: 0.10
+
+baseline:
+  cv_folds: 5
+
+indobert:
+  checkpoint: indobenchmark/indobert-base-p2
+  max_length: 128
+  learning_rates: [5.0e-5, 3.0e-5, 2.0e-5]
+  batch_sizes: [16, 32]
+  max_epochs: 4                             # tuning hemat: 4 epoch, epoch terbaik dipilih dari validation
+  tuning_seed: 42
+  final_seeds: [13, 21, 42, 87, 100]
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  max_per_device_batch: auto                # auto: 16 jika VRAM < 10 GB (sisanya lewat gradient accumulation)

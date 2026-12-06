@@ -1,0 +1,143 @@
+kategori,ada_negasi,is_reply,text,label,pred_svm,pred_indobert
+"SVM benar, IndoBERT salah",True,False,Udah belum benned ya buktikan,negatif,negatif,netral
+"SVM benar, IndoBERT salah",True,False,Anak SMA ga tau perkalian sama sekali,positif,positif,negatif
+"SVM benar, IndoBERT salah",True,True,"Lah kocak yang bikin tak berakhlak 
+ Kan gara² kebanyakan main sosmed",positif,positif,negatif
+"SVM benar, IndoBERT salah",True,False,om bennix tadi sebelum buka yt kan saya buka ig nah di situ banyak anak di bawah umur akunnya yang belum kena ban cocok nya harus di perketat,positif,positif,netral
+"SVM benar, IndoBERT salah",True,False,"Ketika diajak ngomong jadi gak nyambung,kaya kebingungan karna isi otaknya kosong",positif,positif,negatif
+"SVM benar, IndoBERT salah",True,False,Tdk ada kata terlambat.... 🙏🙏✌️👍,positif,positif,negatif
+"SVM benar, IndoBERT salah",True,False,"Banyak orang pandai tp tidak cerdas cara berpikir, ngapain susah2 seharusnya unur 17 th baru boleh membawa hp...karena hp sudah merusak generasi bangsa terutama game ...Pemerintah tidak peka",positif,positif,negatif
+"SVM benar, IndoBERT salah",False,False,Alhamdulillah 😊,positif,positif,netral
+"SVM benar, IndoBERT salah",False,False,Kurangi pemakain internet via hp,positif,positif,negatif
+"SVM benar, IndoBERT salah",False,False,"Assalamualaikum,ya,, bagus itu, trus tindak lanjutnya pemberantasan judi online gmn ni,,setiap chenel YouTube live pasti di penuhi iklan judi online,ayo Bu Mentri Brantas lagi.",negatif,negatif,positif
+"SVM benar, IndoBERT salah",False,False,Mantab❤,positif,positif,netral
+"SVM benar, IndoBERT salah",False,False,TeLAT!!!,positif,positif,negatif
+"SVM benar, IndoBERT salah",False,False,MANTAB👍🇮🇩,positif,positif,netral
+"SVM benar, IndoBERT salah",False,False,Hoaxx kita masih di sini,negatif,negatif,netral
+"SVM benar, IndoBERT salah",False,False,Mamam cil😂,positif,positif,negatif
+"SVM benar, IndoBERT salah",False,False,KAPAN PEMERINTAH MELARANG ANAK DI BAWAH UMUR BERMAIN GADGET SAMPAI KECANDUAN😏,positif,positif,negatif
+"SVM benar, IndoBERT salah",False,True,@USER yoi,negatif,negatif,netral
+"SVM benar, IndoBERT salah",False,False,Nope,negatif,negatif,netral
+"SVM benar, IndoBERT salah",False,False,tiktok hapus,positif,positif,negatif
+"SVM benar, IndoBERT salah",False,False,Nooo,negatif,negatif,netral
+"SVM benar, IndoBERT salah",False,False,Lawak,negatif,negatif,netral
+"SVM benar, IndoBERT salah",False,False,"Percuma, anak"" Di bawah 16 tahun akan membuat akun dengan tanggal lahir dan tahun lahir di tuakan, jadi anak"" Yg kelahiran tahun 2010 ke atas bakal pakai tahun lahir di bawah 1990an",negatif,negatif,netral
+"SVM benar, IndoBERT salah",False,False,Era udh beda bang😢,netral,netral,negatif
+"SVM benar, IndoBERT salah",False,False,"hapus fb pro, tiktok dan  semacamnya",positif,positif,negatif
+"SVM salah, IndoBERT benar",True,False,"Kalo saya agak tidak dukung karna saya bikin channel gimaaaaan oy kalo GK , bikin kaya yang bikin video yang tibenar bagi anak anak hapus aja 🗿💢",negatif,positif,negatif
+"SVM salah, IndoBERT benar",True,False,"Gw sangat mendukung kebijakan ini walaupun gw masih dibawah 16 tahun tapi tahun ini bakal 16 tahun, hanya tinggal menunggu beberapa bulan lagi
+
+Lagian entah kenapa bocil² gen alpha jaman sekarang dah dikasih hp sama ortunya, terutama yang masih prasekolah sampe 10 tahun
+Padahal gw umur segitu cuman ngerti main HP lawas yang masih pake keyboard, ga ngerti caranya main HP android",positif,netral,positif
+"SVM salah, IndoBERT benar",True,True,"Betul ! Orang tuanya gak tanggung jawab akhirnya orang lain yang terima imbasnya, suka bikin kerusuhan. Orang tuanya cuma bisa enak-enak doank bikin giliran lahir tuh bocil malah sibuk ditinggal kerja pabrik akhirnya kacau akhlaq nya.",positif,negatif,positif
+"SVM salah, IndoBERT benar",True,True,Tapi itu masalah logical nya anak malah dikasih hp sama orng tua pas mereka tidak tau abc dan pas akun mereka di ban mereka tetap rewel sampai orng tua harus pakai ktp mereka ben mereka senang. Ndak cuma ini gagal melindungi anak tapi menghukum semua orng dewasa,negatif,positif,negatif
+"SVM salah, IndoBERT benar",True,True,"Gue sebagai anak zaman sekarang cuma mau bilang: jangan cuma diam dan nunggu! Sebagai orang tua, kalian harus mau belajar karena nasib anak ada di tangan kalian. Faktanya, banyak orang tua yang masih gaptek gblok akut.
+
+ bocil"" bisa nonton bokep handphone, dan gue berani jamin orang tuanya nggak bakal tahu. Gimana para orang tua mau mengontrol aktivitas digital anaknya, kalau sekadar isi pulsa atau ganti pengaturan privasi aja mereka nggak bisa? Jangan biarkan ketidaktahuan ke goblkn generasi kalian justru menjerumuskan masa depan anak sendiri. Trus bisanya nyalahin anak jaman sekarang kok begini kok begitu!!!!!  Kalian orang tua gmnnnn???",netral,positif,netral
+"SVM salah, IndoBERT benar",True,False,"Apa yg hrs dibanggakan kakak, situs judolnya gak diurus tuh ada apa dan knapeee?",negatif,positif,negatif
+"SVM salah, IndoBERT benar",True,False,"Larangan adalah perintah .
+Itulah netizen .
+Kalau mau ya jangan nanggung nanggung .
+Blokir semua media  yg dirasakan mengganggu negara .",negatif,positif,negatif
+"SVM salah, IndoBERT benar",True,False,Emang masalah judi online itu berat tapi bukan berarti perlindungan anak lewat PP Tunas ini gak penting karena dua duanya harus jalan barengan demi kebaikan kita,positif,negatif,positif
+"SVM salah, IndoBERT benar",True,True,"​​@USER Umur? U-17 sampai U-18 bukannya perlu diawasi, ya?
+
+Seumpama, kalau memang anak pegang HP, apakah pasti dijawab oleh anaknya? 
+
+
+
+Biar anak mandiri bukan alasan orang tua melepas tanggung jawab
+👍",netral,positif,netral
+"SVM salah, IndoBERT benar",True,True,"Bukan cuma Roblox yang akan di batasi,tapi game yang ada fitur chat,live streaming,dan interaksi bebas,bakal disikat sama pemerintah tapi bertahap tahap Mulai dari 8 platform big besar sampe semua platform lainnya yang fiturnya bahaya buat bocil",netral,negatif,netral
+"SVM salah, IndoBERT benar",True,False,"Konten ini tdk hanya ditunjukan untuk perbaikan gen Z alpha dan Beta saja, tp jg untuk kita jg sbgai org tua gen millenial dll krna ikut terlena membuang waktu karena hiburan palsu gedget tdk terasa menjadi org yg introvert scroll” dari waktu terang berganti petang 😢 gk dpt apa”.",positif,negatif,positif
+"SVM salah, IndoBERT benar",False,False,😢 padahal cuma main doang asik aku mau main game just tornado 😢,negatif,positif,negatif
+"SVM salah, IndoBERT benar",False,False,"gua setuju dengan program pemerintah yang ini ,karena resiko medsos buat anak kecil lebih besar daripada manfaat nya ,jadi ini perlindungan lah mereka",positif,negatif,positif
+"SVM salah, IndoBERT benar",False,False,Sekalian game online juga... 😂😂😂,negatif,positif,negatif
+"SVM salah, IndoBERT benar",False,False,Aku setuju kalau Roblox diblokir aku sudah bosan dengan Roblox,positif,netral,positif
+"SVM salah, IndoBERT benar",False,False,kerenn,positif,negatif,positif
+"SVM salah, IndoBERT benar",False,True,@USER yang di atas umr 16 ada chatnya? :p,netral,negatif,netral
+"SVM salah, IndoBERT benar",False,True,Iya juga jir ada juga igrs😢😢,netral,negatif,netral
+"SVM salah, IndoBERT benar",False,False,MENKOMDIGI GOBLOK!!!!!,negatif,positif,negatif
+"SVM salah, IndoBERT benar",False,False,Amannnn😅😅😅😅,netral,negatif,netral
+"SVM salah, IndoBERT benar",False,False,Pada pinter mereka beralih akun atau pake akun orangtuanya,negatif,netral,negatif
+"SVM salah, IndoBERT benar",False,False,kembalikan privasi ku !,negatif,netral,negatif
+"SVM salah, IndoBERT benar",False,False,"Apakah Anda Yakin Untuk Anak Anak Bermain Judol? 
+
+
+
+
+
+
+Yakin.    Kembalikan digital",negatif,positif,negatif
+"SVM salah, IndoBERT benar",False,False,"Alhamdulilah,",positif,netral,positif
+"SVM salah, IndoBERT benar",False,True,😂 wkwkwkwkwkwk Game GTA San Andreas untuk bocil umur 3 tahun terus game berkebun untuk 18 tahun ke atas kan guoblok.,negatif,positif,negatif
+"SVM salah, IndoBERT benar",False,False,Amannnnnnnm,netral,negatif,netral
+"SVM salah, IndoBERT benar",False,False,"Waduh, saya masih anak-anak nih",netral,positif,netral
+"SVM salah, IndoBERT benar",False,True,​@USER PASTIII,netral,negatif,netral
+"SVM salah, IndoBERT benar",False,False,Judo tuhl yang paling meresahkan,negatif,positif,negatif
+"SVM salah, IndoBERT benar",False,True,"Data AI nya buat menentukan yg makai anak bawah umur atau dewasa bgmn? 
+
+Face Recognition? 
+Finger print? 
+Data KTP? 
+
+Ntr bocor lagi gmn 😅",negatif,positif,negatif
+keduanya salah,True,False,"kalo pandangan ku (gen z 2005 keatas) lebih pembatasan hp dan pendekatan antar keluarga ya, keluarga ku gitu, hp dibatasi di waktu tertentu aja semisal butuh (kalo ada tugas pake hp ibu ku lebih sering waktu itu) dan kalo ga ada tugas ya isi waktu luang bareng keluarga dan biasain baca buku, sekarang aku jadi ga terlalu tergantung sama sosmed, butuh kalau buat belajar, cari info scholarships, dll. itu semua juga tergantung dari cara didik orang tua dan gimana anak menanggapi nya yaa❤",netral,positif,positif
+keduanya salah,True,False,Saya kontrol anak hanya pakai 4 jam 1 hari melalui aplikasi kontrol.dalam 4 jam pakai gak bisa lagi kecuali aplikasi pilihan.tapi makin besar anak makin pintar membuka YouTube dari membagi link😅,positif,negatif,netral
+keduanya salah,True,False,"Setuju, setuju.. 
+Aturan macam macan ompng, ada tapi ga bisa diterapkan..
+Medsos tanpa kyc, mana bisa di terapkan",negatif,positif,positif
+keduanya salah,True,False,"Akhirnya....Anak2 Di Suruh Kembali Ke Jaman Jadul !
+Main Kelereng Aja, Jangan Main HP.
+😅",negatif,positif,positif
+keduanya salah,True,True,"Stfu, Komdigi Tidak Mengurusi Koruptor bro🥀✌",positif,negatif,negatif
+keduanya salah,True,False,"aku sudah gak bisa nonton YouTube dan sekarang 
+
+ aku pakai gotob",negatif,netral,netral
+keduanya salah,True,True,"Ngapain nanya di sini nak, dia bukan orang pemerintah.
+Cuma dia mengedukasi soal sumberdaya manusia di konteks ini 
+Jika bicara judol, nanya sana kẻ KOMDIGI 😮‍💨😅",positif,negatif,negatif
+keduanya salah,True,True,"​@USER coi, gw dah sering liat banyak bocil fomo terhadap hal padahal aslinya mereka nggak ngerti kek masalah pemerintah lah atau apa lah gitu",positif,negatif,negatif
+keduanya salah,True,True,"​@USER saya seperti itu bng, klo cuma membatasi akun anak dari umur, menurut saya itu tidak terlalu efisien rasa nya",negatif,positif,positif
+keduanya salah,True,False,Eh dengar dengar youtube gak jadi benar gak sih takutnya diblokir juga lagi,netral,negatif,negatif
+keduanya salah,True,False,Sy GK terima,negatif,positif,netral
+keduanya salah,True,False,"Harusnya orang tua juga harus sadar, mau menyediakan waktu interaksi dengan anaknya bukan sibuk sendiri. Banyak orang tua kasih gadget ke anak karena males  momong, parahnya dikasih akun tidak sesuai usia anaknya. Padahal sejak lama setiap aplikasi sudah ada ketentuan usia pemakai.",netral,positif,positif
+keduanya salah,True,False,KETIKA OTAK JADUL MEMBUAT ATURAN??....KELEBIHAN INTERNET PADA ANAK. BAROMETERNYA ANAK GENERASI INDONESIA MINIMAL DIA MAMPU MEMAKAN  3 RANGKAP MATERI DALAM SATU SAAT  SECARA BERSAMAAN {APALAGI DGN FOKUS SATU2} DAN KEMAPUAN ITU SALAH SATUNYA DIPEROLEH DARI KEBIASAAN OTAK ANAK TIDAK BERHENTI BEKERJA KETIKA MENSEKROL HP. OTAK TERBIASA PANAS SAMPAI LUPA WAKTU. .COBA CEK BANYAK PENEMU2 TEKHNOLOGI ITU BERAWAL DARI KEBIASAAN ANAK DI USIA DINI. INDONESIA SEHARUSNYA LEBIH CERDAS. JANGANLAH MELARANG SESUATU KENISCAYAAN ZAMAN. ANDA HANYA PERLU MEMBUAT KETEGASAN BATAS. JANGANLAH MENCIPTAKAN GENERSAI OTAK LELET.,negatif,positif,positif
+keduanya salah,False,True,Iya bener,negatif,positif,netral
+keduanya salah,False,False,Untuk Bocil Siap2 Jamcare Media,negatif,positif,positif
+keduanya salah,False,False,Males ah mending Main game Offline aje,netral,negatif,negatif
+keduanya salah,False,False,Tutup aja biar g ribet,netral,positif,negatif
+keduanya salah,False,False,"Banyak ortu,nya yg mendukung itu bu,
+   tpi bnyak juga ortu yg ngajari suruh buat akun palsu bu...
+   Memalsukan usia anak""nyaaa...
+😮😢😢😢😮",netral,positif,positif
+keduanya salah,False,True,Besok kena nangis🗿,positif,negatif,netral
+keduanya salah,False,False,Rusaknya geberasi muda di Indonesia mayoritas disebabkan dari Sistim Pendidikan yg. dibangun dgn. prodak politik praktis sarat korupsi. Terlanjur rusak baru bahas hal hal yg. berkaitan penggunaan teknologi inoirmasi.,negatif,positif,positif
+keduanya salah,False,False,PEMBATASAN USIA PENGGUNA MEDIA SOSIAL TERUTAMA UNTUK ANAK ANAK,netral,positif,positif
+keduanya salah,False,True,​@USERាឡុតឃូ setuju dengan kakak nya,negatif,positif,positif
+keduanya salah,False,True,"Lah 
+Itu komdigi kocak
+Emg tugas komdigi brantas korupsi",positif,negatif,negatif
+keduanya salah,False,False,"Berlebihan sih,tapi memang ini bagus untuk anak anak tetapi,dimedsos harus nya kalo ada yg ngeliat aneh aneh itu langsung dikasih peringatan aja gitu cukup",netral,positif,positif
+keduanya salah,False,False,1 lagi yg perlu di blokir VPN,positif,negatif,negatif
+keduanya salah,False,False,Intagram juga,positif,negatif,netral
+keduanya salah,False,True,Iya,negatif,positif,netral
+keduanya salah,False,False,Hoooaaaxxxxxxxx,netral,negatif,negatif
+keduanya salah,False,True,Ketahuan pemain judol lu. 😂😂,positif,negatif,negatif
+keduanya salah,False,False,"Semangat.. Tp tlg judol juga diberantas donk ! 
+Trs tlg juga iklan2 yg muncul juga di saring donk ! 
+Tayangan judi diluar negri yg muncul di youtube juga hrs bs diblokir donk, krn di t4 ku mrk nonton org adu ayam di negara lain lwt youtube trs mrk juga taruhan disitu.. 😒",positif,negatif,negatif
+keduanya salah,False,False,Harusnya dibawah 13thn,positif,netral,netral
+keduanya salah,False,False,Aku umur 9masih aman aja,negatif,netral,netral
+keduanya salah,False,True,Betul bang 👍👍,positif,netral,netral
+keduanya salah,False,False,Aku 12  tahun kok bisa,negatif,netral,netral
+keduanya salah,False,False,"mungkin pemerintah hanya sebatas anjuran 
+
+tapi max hanya aku dibawah umur akan diblokir , dan anak dibawah umur dilarang ditampilkan di media sosial , wajib blur",netral,positif,positif
+keduanya salah,False,True,"Karena akun medsos anak di setel umurnya, yang aslinya 16 kebawah malah 16 keatas.(Hanya menjelaskan saja)",negatif,positif,netral
+keduanya salah,False,True,​@USER gw setuju😂,negatif,positif,netral
+keduanya salah,False,False,Selain kebijakan pembatasan usia ini. Lebih baik pemerintah rancang ulang deh kurikulum pendidikan saat ini. Jujur sejak ujian nasional hilang bocah bocah pada ngeremehin mikirnya jadi nilai brapapun pastu lulus..,negatif,positif,positif
+keduanya salah,False,False,anak2 skrg yg membentuk adl org tua mereka si gen milenial.....salahin  gen milenial ortu mereka sih,netral,positif,positif
+keduanya salah,False,True,Sama jir :(,negatif,netral,netral
+keduanya salah,False,False,"Tapi masih bnyak anak yg pake akun orang tuax
+Mohon pemerintah lebih tegas untuk men non aktifkan gem gem dan tiktok",positif,negatif,negatif

@@ -1,0 +1,9 @@
+{
+  "n_baris_saran": 2155,
+  "n_dikoreksi_aditya": 0,
+  "persen_dikoreksi": 0.0,
+  "n_disetujui": 2155,
+  "n_sampel_dicek": 200,
+  "akurasi_saran_sampel": 0.955,
+  "kappa_saran_vs_aditya_sampel": 0.9391
+}

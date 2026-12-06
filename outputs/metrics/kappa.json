@@ -1,0 +1,43 @@
+{
+  "n_subset": 400,
+  "n_kalibrasi_dikecualikan": 200,
+  "kappa_4_kelas_termasuk_buang": 0.5086,
+  "n_3_kelas": 283,
+  "kappa_3_kelas_sentimen": 0.5878,
+  "interpretasi_3_kelas": "moderate",
+  "persen_sepakat": 0.64,
+  "confusion_baris_aditya_kolom_claude": {
+    "labels": [
+      "positif",
+      "negatif",
+      "netral",
+      "buang"
+    ],
+    "matrix": [
+      [
+        72,
+        1,
+        13,
+        15
+      ],
+      [
+        19,
+        105,
+        24,
+        29
+      ],
+      [
+        2,
+        15,
+        32,
+        10
+      ],
+      [
+        3,
+        4,
+        9,
+        47
+      ]
+    ]
+  }
+}

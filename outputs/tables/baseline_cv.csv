@@ -1,0 +1,4 @@
+model,cv_macro_f1,best_params
+svm,0.694,"{'clf__C': 1, 'tfidf__min_df': 1}"
+nb,0.6844,"{'clf__alpha': 0.5, 'tfidf__min_df': 1}"
+knn,0.6733,"{'clf__n_neighbors': 11, 'clf__weights': 'distance', 'tfidf__min_df': 2}"

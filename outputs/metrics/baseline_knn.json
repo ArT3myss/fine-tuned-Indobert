@@ -1,0 +1,42 @@
+{
+  "accuracy": 0.6327433628318584,
+  "macro_precision": 0.6404170071922713,
+  "macro_recall": 0.6229099937295576,
+  "macro_f1": 0.6292824207905364,
+  "negatif_precision": 0.6404494382022472,
+  "negatif_recall": 0.6404494382022472,
+  "negatif_f1": 0.6404494382022472,
+  "negatif_support": 89,
+  "netral_precision": 0.6744186046511628,
+  "netral_recall": 0.5576923076923077,
+  "netral_f1": 0.6105263157894737,
+  "netral_support": 52,
+  "positif_precision": 0.6063829787234043,
+  "positif_recall": 0.6705882352941176,
+  "positif_f1": 0.6368715083798883,
+  "positif_support": 85,
+  "model": "knn",
+  "best_params": {
+    "clf__n_neighbors": 11,
+    "clf__weights": "distance",
+    "tfidf__min_df": 2
+  },
+  "cv_macro_f1": 0.6733188935536284,
+  "confusion_matrix": [
+    [
+      57,
+      8,
+      24
+    ],
+    [
+      10,
+      29,
+      13
+    ],
+    [
+      22,
+      6,
+      57
+    ]
+  ]
+}

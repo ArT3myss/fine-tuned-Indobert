@@ -1,0 +1,16 @@
+# Versi yang diuji (26 Nov 2026). Install torch dulu sesuai CUDA, lihat README.md.
+torch>=2.4
+transformers>=5.0,<6
+accelerate>=1.0
+scikit-learn>=1.5
+pandas>=2.2
+openpyxl>=3.1
+PySastrawi==1.2.1
+google-api-python-client>=2.100
+python-dotenv>=1.0
+PyYAML>=6.0
+matplotlib>=3.8
+joblib>=1.3
+pytest>=8.0
+# opsional, filter bahasa yang lebih akurat:
+# fasttext-wheel

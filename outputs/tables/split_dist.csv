@@ -1,0 +1,4 @@
+split,n,negatif,netral,positif
+train,1800,712,413,675
+val,225,89,52,84
+test,226,89,52,85

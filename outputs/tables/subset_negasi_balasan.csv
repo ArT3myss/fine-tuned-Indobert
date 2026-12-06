@@ -1,0 +1,6 @@
+subset,n,svm_macro_f1,indobert_macro_f1
+semua,226,0.6838,0.7095
+mengandung negasi,69,0.6426,0.7092
+tanpa negasi,157,0.6983,0.7095
+top-level,183,0.7333,0.7197
+balasan,43,0.4364,0.5983

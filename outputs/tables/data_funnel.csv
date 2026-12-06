@@ -1,0 +1,7 @@
+tahap,jumlah
+Komentar mentah (top-level + balasan),4935
+Setelah buang kosong / hanya emoji-simbol,4845
+Setelah buang top-level < 1 kata,4845
+Setelah buang spam/promosi,4841
+Setelah filter bahasa Indonesia (heuristik leksikon),4812
+Setelah hapus duplikat teks,4521
